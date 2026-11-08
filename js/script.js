@@ -61,15 +61,24 @@ const translations = {
     bookingDesc: `Sistema completo de reserva de citas y gestión de horarios en tiempo real con pasarela de pagos y notificaciones automáticas.<br><br>
     Garantiza el control estricto de concurrencia para evitar solapamientos (*double-booking*) y una gestión precisa de zonas horarias e intervalos de disponibilidad mediante la API (java.time) en UTC.<br><br>
     Implementa un flujo de reserva completo con pagos en línea mediante **Stripe Checkout** y confirmaciones automáticas multicanal por correo electrónico (**Resend API**) y mensajería instantánea (**Twilio WhatsApp/SMS**).<br><br>
-    Arquitectura Técnica: Diseñada bajo una estructura desacoplada con backend en Spring Boot sobre PostgreSQL securizado con **Spring Security y JWT**, panel de administración para gestión de servicios/horarios, y frontend SPA reactivo desarrollado con **React (Vite)** y **Tailwind CSS**, desplegado de forma independiente en Vercel y Render.`,
+    Arquitectura Técnica: Diseñada bajo una estructura desacoplada con backend en Spring Boot sobre PostgreSQL securizado con **Spring Security y JWT**, panel de administración para gestión de servicios/horarios, y frontend SPA reactivo desarrollado con **React (Vite)** y **Tailwind CSS**.`,
 
     // --- PROYECTO: EUDI VERIFIER ---
-    verifierStatus: "En Desarrollo",
+    verifierStatus: "Listo para Producción",
     verifierTitle: "EUDI Verifier - SDK Identidad Digital & SSI",
-    verifierDesc: `Verificador de credenciales verificables (Verifiable Credentials / Attestations) integrado con el ecosistema de billeteras digitales europeas (EUDI Wallet - eIDAS2).<br><br>
-    Permite a aplicaciones y servicios autenticar usuarios y validar atributos personales o profesionales respetando la privacidad (Zero-Knowledge Proofs / Selective Disclosure) y sin intermediarios centralizados.<br><br>
-    Diseñado bajo arquitectura modular y extensible para integrarse mediante un SDK técnico, facilitando el intercambio seguro de datos de identidad en tiempo real.<br><br>
-    Arquitectura Técnica: Core backend desarrollado con Java y Spring Boot para la lógica cryptográfica, gestión de esquemas de credenciales y validación de firmas digitales. Integración de API REST documentada y probada con Postman, preparada para conectarse con cualquier cliente frontend.`,
+    verifierDesc: `Verificador de credenciales digitales descentralizadas integrado con el ecosistema de billeteras europeas (EUDI Wallet / eIDAS 2.0).<br><br>
+    Permite a aplicaciones y servicios autenticar usuarios y validar atributos de identidad garantizando la privacidad mediante divulgación selectiva (Selective Disclosure / SD-JWT) sin intermediarios centralizados.<br><br>
+    Diseñado bajo una arquitectura desacoplada para facilitar el intercambio seguro de datos de identidad en tiempo real mediante un simulador de Wallet interactivo y flujos de autenticación OpenID4VP.<br><br>
+    Arquitectura Técnica: Core backend en Java 21 y Spring Boot 3 para la lógica criptográfica, verificación de firmas digitales y persistencia en PostgreSQL (Neon). Frontend reactivo desarrollado en Angular 18 con Signals, emitiendo y procesando desafíos de verificación en tiempo real.`,
+    
+    // --- PROYECTO: FleetSync ---
+    verifierStatus: "En Desarrollo",
+    verifierTitle: "FleetSync - Plataforma B2B de Gestión de Flotas y Logística",
+    verifierDesc: `Software SaaS dirigido a empresas de reparto medianas, flotas de técnicos o servicios de mensajería local que necesitan optimizar rutas y monitorizar vehículos en tiempo real.<br><br>
+    Optimización de Rutas: Integrar lógica en el backend para calcular rutas óptimas.<br><br>
+    Tiempo Real (WebSockets / SSE): Panel de control tipo mapa donde los conductores envían su posición por GPS y el administrador ve los vehículos moverse en directo.<br><br>
+    Multi-tenant: Cada empresa de reparto gestiona sus propios furgones, conductores y clientes finales aislados por tenant_id.<br><br>
+    Stack: Spring Boot + PostgreSQL (con extensiones espaciales PostGIS) + Angular + WebSockets.`,
     
     skillsTitle: "Mis habilidades",
     closeModal: "✖",
@@ -134,15 +143,24 @@ const translations = {
     bookingDesc: `Complete real-time appointment booking and scheduling management system with a payment gateway and automated notifications.<br><br>
     Ensures strict concurrency control to prevent overlaps (double-booking) and precise management of time zones and availability intervals using the API (java.time) in UTC.<br><br>
     Implement a complete booking flow featuring online payments via **Stripe Checkout** and automated multi-channel confirmations via email (**Resend API**) and instant messaging (**Twilio WhatsApp/SMS**).<br><br>
-    Technical Architecture: Designed with a decoupled structure featuring a Spring Boot backend on PostgreSQL secured with **Spring Security and JWT**, an administration panel for service and schedule management, and a reactive SPA frontend built with **React (Vite)** and **Tailwind CSS**, independently deployed on Vercel and Render.`,
+    Technical Architecture: Designed with a decoupled structure featuring a Spring Boot backend on PostgreSQL secured with **Spring Security and JWT**, an administration panel for service and schedule management, and a reactive SPA frontend built with **React (Vite)** and **Tailwind CSS**.`,
 
     // --- PROJECT: EUDI VERIFIER ---
-    verifierStatus: "In Development",
+    verifierStatus: "Production Ready",
     verifierTitle: "EUDI Verifier - Digital Identity & SSI SDK",
-    verifierDesc: `Verifiable Credentials (and Attestations) verifier integrated with the European Digital Identity Wallet ecosystem (EUDI Wallet - eIDAS2).<br><br>
-    Enables applications and services to authenticate users and validate personal or professional attributes while preserving privacy (Zero-Knowledge Proofs / Selective Disclosure) without centralized intermediaries.<br><br>
-    Designed under a modular and extensible architecture as a technical SDK, facilitating real-time secure identity data exchange.<br><br>
-    Technical Architecture: Core backend built with Java and Spring Boot handling cryptographic logic, credential schema management, and digital signature validation. REST API design documented and tested with Postman, ready for frontend integration.`,
+    verifierDesc: `Verifier for decentralized digital credentials, integrated with the European wallet ecosystem (EUDI Wallet / eIDAS 2.0).<br><br>
+    It enables applications and services to authenticate users and validate identity attributes, ensuring privacy through selective disclosure (Selective Disclosure / SD-JWT) without centralized intermediaries.<br><br>
+    Designed using a decoupled architecture to facilitate the secure, real-time exchange of identity data, featuring an interactive Wallet simulator and OpenID4VP authentication flows.<br><br>
+    Technical Architecture: Core backend built with Java 21 and Spring Boot 3, handling cryptographic logic, digital signature verification, and data persistence in PostgreSQL (Neon). Reactive frontend developed in Angular 18 using Signals, issuing and processing verification challenges in real time.`,
+    
+    // --- PROYECTO: FleetSync ---
+    verifierStatus: "In Development",
+    verifierTitle: "FleetSync - B2B Fleet Management and Logistics Platform",
+    verifierDesc: `SaaS software designed for mid-sized delivery companies, fleets of technicians, or local courier services that need to optimize routes and monitor vehicles in real time.<br><br>
+    Route Optimization: Integrate logic into the backend to calculate optimal routes.<br><br>
+    Real-time (WebSockets / SSE): A map-based control panel where drivers transmit their GPS location, allowing the administrator to watch the vehicles move in real time.<br><br>
+    Multi-tenant: Each delivery company manages its own vans, drivers, and end customers, isolated by tenant_id.<br><br>
+    Stack: Spring Boot + PostgreSQL (with PostGIS spatial extensions) + Angular + WebSockets.`,
     
     skillsTitle: "My Skills",
     closeModal: "✖", 
@@ -240,6 +258,7 @@ initCarousel("carousel1");
 initCarousel("carousel2"); 
 initCarousel("carousel3");
 initCarousel("carousel4");
+initCarousel("carousel5");
 
 /* MODAL CON ZOOM + FLECHAS */ 
 
