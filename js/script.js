@@ -72,9 +72,9 @@ const translations = {
     Arquitectura Técnica: Core backend en Java 21 y Spring Boot 3 para la lógica criptográfica, verificación de firmas digitales y persistencia en PostgreSQL (Neon). Frontend reactivo desarrollado en Angular 18 con Signals, emitiendo y procesando desafíos de verificación en tiempo real.`,
     
     // --- PROYECTO: FleetSync ---
-    verifierStatus: "En Desarrollo",
-    verifierTitle: "FleetSync - Plataforma B2B de Gestión de Flotas y Logística",
-    verifierDesc: `Software SaaS dirigido a empresas de reparto medianas, flotas de técnicos o servicios de mensajería local que necesitan optimizar rutas y monitorizar vehículos en tiempo real.<br><br>
+    fleetsyncStatus: "En Desarrollo",
+    fleetsyncTitle: "FleetSync - Plataforma B2B de Gestión de Flotas y Logística",
+    fleetsyncDesc: `Software SaaS dirigido a empresas de reparto medianas, flotas de técnicos o servicios de mensajería local que necesitan optimizar rutas y monitorizar vehículos en tiempo real.<br><br>
     Optimización de Rutas: Integrar lógica en el backend para calcular rutas óptimas.<br><br>
     Tiempo Real (WebSockets / SSE): Panel de control tipo mapa donde los conductores envían su posición por GPS y el administrador ve los vehículos moverse en directo.<br><br>
     Multi-tenant: Cada empresa de reparto gestiona sus propios furgones, conductores y clientes finales aislados por tenant_id.<br><br>
@@ -154,9 +154,9 @@ const translations = {
     Technical Architecture: Core backend built with Java 21 and Spring Boot 3, handling cryptographic logic, digital signature verification, and data persistence in PostgreSQL (Neon). Reactive frontend developed in Angular 18 using Signals, issuing and processing verification challenges in real time.`,
     
     // --- PROYECTO: FleetSync ---
-    verifierStatus: "In Development",
-    verifierTitle: "FleetSync - B2B Fleet Management and Logistics Platform",
-    verifierDesc: `SaaS software designed for mid-sized delivery companies, fleets of technicians, or local courier services that need to optimize routes and monitor vehicles in real time.<br><br>
+    fleetsyncStatusStatus: "In Development",
+    fleetsyncTitle: "FleetSync - B2B Fleet Management and Logistics Platform",
+    fleetsyncDesc: `SaaS software designed for mid-sized delivery companies, fleets of technicians, or local courier services that need to optimize routes and monitor vehicles in real time.<br><br>
     Route Optimization: Integrate logic into the backend to calculate optimal routes.<br><br>
     Real-time (WebSockets / SSE): A map-based control panel where drivers transmit their GPS location, allowing the administrator to watch the vehicles move in real time.<br><br>
     Multi-tenant: Each delivery company manages its own vans, drivers, and end customers, isolated by tenant_id.<br><br>
